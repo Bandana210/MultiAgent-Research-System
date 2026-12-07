@@ -1,6 +1,6 @@
 # ResearchMind — Multi-Agent AI Research Assistant
 
-**Live Demo:** [https://researchmind-agent-ig0k.onrender.com](https://researchmind-agent-ig0k.onrender.com)  
+**Live Demo:** [https://researchmind-agent-l3fe.onrender.com](https://researchmind-agent-l3fe.onrender.com)  
 *(Hosted on Render's free tier — initial load may take ~30–50 seconds if the instance has spun down due to inactivity.)*
 
 ---
